@@ -28,7 +28,7 @@
   <aside class="sidebar">
     <a class="identity" href="#top" aria-label="Aditi Sarker home"><span class="monogram">AS</span><span><strong>Aditi Sarker</strong><small>Ph.D. Candidate<br>Multimodal AI</small></span></a>
     <nav class="nav" aria-label="Page sections">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#talks">Talks &amp; Service</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#outside">Outside the lab</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#talks">Talks &amp; Service</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#outside">Outside the lab</a><a href="#contact">Contact</a>
     </nav>
     <div class="sidebar-bottom">
       <div class="social">
@@ -45,10 +45,10 @@
     <section class="section hero" id="about">
       <span class="eyebrow">Computer Science · Wayne State University</span>
       <h1>Aditi Sarker</h1>
-      <p class="tagline">I work on making vision-language models more reliable, grounded, and trustworthy.</p>
+      <p class="tagline">I develop vision-language models that ground their answers in visual evidence and behave more reliably.</p>
       <div class="meta"><span>Ph.D. Candidate, Computer Science</span><span>Detroit, Michigan</span><span>Expected graduation: 2028</span><span><a href="mailto:hq1351@wayne.edu">hq1351@wayne.edu</a></span></div>
-      <p>I am a Ph.D. candidate at Wayne State University researching multimodal large language models (MLLMs). My work focuses on hallucination detection and mitigation, multimodal alignment, spurious-correlation removal, and robust representation learning. I develop representation-level methods and explore reinforcement learning with verifiable rewards to help vision-language models respond based on visual evidence.</p>
-      <p>Before my Ph.D., I taught computer science at Comilla University in Bangladesh. I enjoy combining careful experimentation with practical model development and mentoring students.</p>
+      <p>I am a Ph.D. candidate in Computer Science at Wayne State University, where I study multimodal large language models and trustworthy AI. A model can describe an image fluently and still invent an object, overlook a visual detail, or rely on a misleading background cue. My research asks why these errors happen inside the model and how to make its answers more firmly grounded in what it sees.</p>
+      <p>I work on hallucination mitigation, multimodal alignment, spurious-correlation removal, and robust representation learning. My goal is to build vision-language systems whose claims are supported by visual evidence, including through representation-level interventions and reinforcement learning with verifiable rewards. Before joining Wayne State, I taught computer science at Comilla University in Bangladesh.</p>
       <div class="cta"><a class="button primary" href="Aditi_CV.pdf" target="_blank" rel="noopener">View my CV</a><a class="button secondary" href="https://scholar.google.com/citations?user=HmvDS4cAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a><a class="button secondary" href="https://github.com/krishnaaditi" target="_blank" rel="noopener">GitHub</a></div>
       <div class="callout"><strong>Research interests:</strong> multimodal AI, vision-language models, hallucination mitigation, machine unlearning, trustworthy AI, representation learning, and reinforcement learning with verifiable rewards.</div>
     </section>
@@ -56,10 +56,10 @@
     <section class="section" id="research">
       <span class="eyebrow">Research</span><h2>Reliable multimodal AI</h2>
       <div class="two-col">
-        <div><h3>Hallucination mitigation and grounding</h3><p>I study how internal representations relate to hallucinations and develop methods to improve how models ground their answers in image evidence. My work includes implicit feature stabilization and targeted hidden-state editing.</p></div>
-        <div><h3>Spurious correlations and robust learning</h3><p>My NeurIPS 2026 work uses partition-aware unlearning to reduce misleading object-background associations in vision-language models. I also work on federated optimization and robust representation learning.</p></div>
-        <div><h3>Verifiable feedback for visual reasoning</h3><p>My ongoing research explores reinforcement learning with verifiable rewards (RLVR) for vision-language models, using automatically checkable feedback to improve perception, reasoning, and answer reliability.</p></div>
-        <div><h3>Multimodal alignment</h3><p>I investigate how visual and textual representations can be stabilized and aligned to support more accurate and dependable multimodal systems.</p></div>
+        <div><h3>Stabilizing vision-language representations</h3><p>In INFUSE, I study whether reducing representation changes under mild, meaning-preserving input perturbations can lower hallucinations. The method first stabilizes visual and textual features, then aligns them across modalities so the model can rely more consistently on image evidence.</p></div>
+        <div><h3>Removing spurious visual correlations</h3><p>PURGE targets misleading object-background associations. It partitions training examples into retain and forget groups, then applies unlearning objectives to weaken correlations that cause a model to predict an object from its context rather than from the image.</p></div>
+        <div><h3>Localizing and repairing hallucinations</h3><p>LIFE studies input-specific hallucination detection and correction. It identifies a relevant layer for each input and edits a small part of the model representation to correct a likely hallucination, while limiting changes to unrelated behavior.</p></div>
+        <div><h3>Verifiable feedback for visual reasoning</h3><p>My ongoing work explores reinforcement learning with verifiable rewards (RLVR) for vision-language models. The aim is to use automatically checkable feedback to improve visual perception, reasoning, and response reliability.</p></div>
       </div>
       <h3>Technical skills</h3>
       <ul class="pill-list"><li>Python</li><li>Java</li><li>C / C++</li><li>SQL</li><li>JavaScript</li><li>HTML / CSS</li><li>Linux</li><li>GitHub</li><li>Jenkins</li><li>JUnit</li><li>Google Cloud Platform</li><li>Android Studio</li><li>VS Code</li><li>Eclipse</li><li>WordPress</li></ul>
@@ -100,6 +100,14 @@
         <article class="card"><div class="eyebrow">Poster presentation</div><h3>Hallucination Mitigation for Large Vision Language Models via Implicit Feature Stabilization</h3><p>WiCV @ CVPR 2026</p></article>
       </div>
       <h3>Professional service</h3><p>Reviewer, IEEE Signal Processing Letters (2026).</p>
+    </section>
+
+    <section class="section" id="news">
+      <span class="eyebrow">News</span><h2>Recent updates</h2>
+      <div class="item"><div class="sub">December 2026</div><p>Our paper “Hallucination Mitigation for Large Vision Language Models via Implicit Feature Stabilization” was accepted to AAAI 2027.</p></div>
+      <div class="item"><div class="sub">September 2026</div><p>“Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models” was accepted to the NeurIPS 2026 Evaluations &amp; Datasets Track.</p></div>
+      <div class="item"><div class="sub">2026</div><p>Presented research posters at the WiCV workshop at CVPR 2026 and the WiML workshop at NeurIPS 2026.</p></div>
+      <div class="item"><div class="sub">2026</div><p>Our work on implicit feature stabilization and hierarchical alignment optimization was accepted to the WiCV @ CVPR 2026 workshop.</p></div>
     </section>
 
     <section class="section" id="experience">
